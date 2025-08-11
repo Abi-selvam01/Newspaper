@@ -1,0 +1,29 @@
+body{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE8_WfFpYKZvs7gskj8dZbBQvDQ47jK91WlA&s");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    margin:20px;
+}
+.banner{
+    width: 200%;
+}
+.title{
+    text-align: center;
+}
+.continer{
+    column-width: 300px;
+    column-gap: 2em;
+    padding-bottom:10px ;
+    justify-content:space-evenly ;
+}
+.paragraph {
+    margin-top: 0px;
+    font-size: 1.2em;
+
+}
+
+.col-img{
+    width: 100%;
+
+}
